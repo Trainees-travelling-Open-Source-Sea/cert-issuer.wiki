@@ -1,0 +1,36 @@
+# The Authentication System of Certificate of University
+우리는 대학 시스템을 통해 이루어지는 학위 인증이 끊임없는 학위 위조 문제를 낳는다는 점에 주목하여 이 프로젝트를 시작하게 되었다. 그리고 그에 대한 대비책으로 나온것이 블록 체인 인증서이다.
+
+우리의 프로젝트는 MIT's Media Lab과 Learning Machine이 공동으로 개발하고 있는 'Blockcerts'에 대한 오픈소스 중 cert-issuer에 대한 프로젝트이다. 
+
+# cert-issuer
+cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜잭션을 만들어 블록 체인 인증서를 발급하는 프로젝트이다.  
+***
+## 코드 실행 흐름
+* `cert-issuer -c /etc/cert-issuer/conf.ini` 명령어를 실행하면, cert_issuer/__main__.py의 cert_issuer_main()이 실행된다. (config.py에 정의되어 있음)
+* Cert_issuer_main()의 내용  
+    * __main__.py:  
+        * Cert_issuer_main():  
+            = Config.get_config() : 설정을 불러온다  
+            = Issuer_certificates.main(config) : 실행 
+
+
+* Issue_certificates.main(config)의 내용
+    * Issue_certificates.py:  
+        * main(app_config) : 블록체인 설정 후 issue()실행 및 tx_id 반환  
+            = Issue() : 트랜잭션 발행하고 tx_id(트랜잭션 아이디) 반환  
+            = Pre_batch_actions(config)  
+            = Ensure_balance()  
+            = Issuer 클래스 생성  
+            = Issuer.issue()실행 : issuer.py의 issue() 함수를 실행하고 실제로 issue하는 역할이다. 이 과정에서 Merkle tree의 생성도 같이 한다.  
+            = Post_batch_actions(config)  
+***
+## Docker를 이용한 간단한 학위 인증 과정
+#### 아래 링크를 통해서 Docker를 설치할 수 있다. [Docker 설치](install_Docker)
+#### Docker는 컨테이너 기반의 가상화 도구이다. 이것을 이용해서 학위 인증 과정을 알아볼 수 있다.
+1. Docker를 이용해서 가상의 비트코인 서버에 연결한다.
+2. 비트코인 서버에서 인증서를 받기위해 필요한 비트코인을 받는다.
+3. 학교 고유의 공용키를 받는다.
+4. 학교에 비트코인을 지불하여 인증서를 받는다.
+
+

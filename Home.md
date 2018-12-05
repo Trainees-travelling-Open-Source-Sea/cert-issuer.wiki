@@ -4,10 +4,13 @@
 우리의 프로젝트는 MIT's Media Lab과 Learning Machine이 공동으로 개발하고 있는 'Blockcerts'에 대한 오픈소스 중 cert-issuer에 대한 프로젝트이다. 
 
 참고 : https://www.blockcerts.org/
+
 https://medium.com/mit-media-lab/what-we-learned-from-designing-an-academic-certificates-system-on-the-blockchain-34ba5874f196
 
 # cert-issuer
-cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜잭션을 만들어 블록 체인 인증서를 발급하는 프로젝트이다.  
+cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜잭션을 만들어 블록 체인 인증서를 발급하는 프로젝트이다.
+
+![p2](https://user-images.githubusercontent.com/45032618/49503652-51380a00-f8bb-11e8-8ed6-b451978dd3b0.png)  
 ***
 ## 코드 실행 흐름
 * `cert-issuer -c /etc/cert-issuer/conf.ini` 명령어를 실행하면, cert_issuer/__main__.py의 cert_issuer_main()이 실행된다. (config.py에 정의되어 있음)

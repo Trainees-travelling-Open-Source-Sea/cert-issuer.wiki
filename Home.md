@@ -55,4 +55,5 @@ cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜
 
 
 <sup>1</sup>: BLOCKCERTS 계정의 cert-issuer repository에 인증에 필요한 cert-viewer repository를 포함시킨 구조를 취하였습니다.
+
 <sup>2</sup>: application을 신속하게 구축, 테스트 및 배포할 수 있는 software platform입니다. Docker는 소프트웨어를 컨테이너(container)라는 표준화된 unit으로 패키징(packaging)하며, 이 컨테이너에는 라이브러리, 시스템 도구, 코드, 런타임 등 소프트웨어를 실행하는 데 필요한 모든 것이 포함되어 있습니다. Docker를 사용하면 환경에 구애받지 않고 애플리케이션을 신속하게 배포 및 확장할 수 있으며 코드가 문제없이 실행될 것임을 확신할 수 있습니다.

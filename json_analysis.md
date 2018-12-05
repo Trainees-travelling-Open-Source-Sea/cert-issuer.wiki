@@ -28,6 +28,9 @@
 .  
 <img width="960" alt="15" src="https://user-images.githubusercontent.com/44947647/49428500-8f64f900-f7e9-11e8-96ac-3cb4bedb117a.png">
 
+***
+#### 이러한 정보를 담고 있는 json 파일이 파일이 블록 체인에 배치되고, 인증서 자체 뿐만 아니라 블록체인상에서 인증서 해시가 있는 위치까지 모두 공개해야 하므로 투명성이 보장된다.
+
 
 
 

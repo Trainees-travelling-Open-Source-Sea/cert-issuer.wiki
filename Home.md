@@ -66,6 +66,10 @@ cert-issuer는 발급기관에서 인증서 자체의 해시가 포함된 트랜
 
 
 
+***
+
+
+
 
 <sup>1</sup>: BLOCKCERTS 계정의 cert-issuer repository에 인증에 필요한 cert-viewer repository를 포함시킨 구조를 취하였습니다.
 
